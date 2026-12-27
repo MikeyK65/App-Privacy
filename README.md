@@ -13,6 +13,7 @@ These per-app policies take precedence over this one:
 
 - [DevFlow](DevFlow.md) — Azure DevOps client
 - [Caravan Navigation](CaravanNavigation.md) — caravan and motorhome satnav
+- [Workout Data Manager](WorkoutDataManager.md) — uploads workouts to Strava and other services
 
 Applications with no per-app policy listed above process all data locally on your device
 and transmit nothing.
@@ -34,4 +35,4 @@ This policy will be updated before release if any app's data handling changes.
 
 Contact: devmikekennedy@gmail.com
 
-Last updated: 20 October 2026
+Last updated: 27 December 2026
